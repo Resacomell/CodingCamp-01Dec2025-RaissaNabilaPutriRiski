@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Revou</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="./Logo_revou.png" alt="Logo">
+        </div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Our Profile</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Message Us</a>
+        </div>
+    </div>
+
+    <div class="hero">
+        <h1>Hi Revou, Welcome To My Website</h1>
+        <p>Ini adalah website latihan punya Raissa</p>
+        <img src="./hero.jpg" alt="Revou Camp">
+    </div>
+
+    <div class="headquarter-section">
+        <div class="headquarter-title">Our Headquarter</div>
+            <div class="hq-container">
+                <div class="hq-item">
+                    <div class="circle jakarta"></div>
+                    Jakarta
+                </div>
+                <div class="hq-item">
+                    <div class="circle bandung"></div>
+                    Bandung
+                </div>
+                <div class="hq-item">
+                    <div class="circle surabaya"></div>
+                    Surabaya
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact-section">
+        
+        <form class="form-box" onsubmit="return submitForm()">
+            <label>Nama</label>
+            <input type="text" id="name">
+
+            <label>Tanggal Lahir</label>
+            <input type="date" id="tgl">
+
+            <label>Jenis Kelamin</label><br>
+            <label><input type="radio" name="gender" value="Laki-Laki"> Laki-Laki</label>
+            <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label><br><br>
+
+            <label>Pesan</label>
+            <textarea id="pesan" rows="5"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <div class="output-box">
+            <p><b>Current time :</b> <span id="waktu"></span></p>
+
+            <script>
+                document.getElementById("waktu").innerText = new Date().toString();
+            </script>
+
+            <p><b>Nama :</b> <span id="outName">-</span></p>
+            <p><b>Tanggal Lahir :</b> <span id="outTTL">-</span></p>
+            <p><b>Jenis Kelamin :</b> <span id="outGender">-</span></p>
+            <p><b>Pesan :</b> <span id="outPesan">-</span></p>
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
